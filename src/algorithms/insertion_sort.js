@@ -18,6 +18,7 @@ export function insertion_sort(input) {
             }
         }
     }
-
+    
+    steps.push({type: "sorted", from: 0, to: arr.length - 1});
     return steps;
 }

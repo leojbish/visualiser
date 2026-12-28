@@ -14,8 +14,10 @@ export function bubble_sort(input) {
                 swapped = true;
             }
         }
+        steps.push({type: "sorted", from: arr.length - 1 - pass, to: arr.length});
         pass += 1;
     }
-
+    
+    steps.push({type: "sorted", from: 0, to: arr.length - 1});
     return steps;
 }
