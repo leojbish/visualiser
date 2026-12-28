@@ -10,7 +10,7 @@ function draw(arr) {
         const bar = document.createElement("div");
         bar.style.height = value * 40 + "px";
         bar.style.width = 40 + "px";
-        bar.style.background = "black";
+        bar.style.background = "azure";
         container.appendChild(bar);
     }
 }
